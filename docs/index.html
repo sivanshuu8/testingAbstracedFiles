@@ -3,48 +3,217 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Man</title>
+    <title>Alice in Neverland | A New Musical</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@300;400;600&display=swap');
 
         body {
-            background-image: url('https://sgetecymsgwpjhhqxkxu.supabase.co/storage/v1/object/public/contagysai/public/files/cef320fe-42cf-4b68-8428-4fd56b1537fe/generated_769bd02c-8442-49bc-9529-0cbea8a26fc1.jpeg');
+            background-color: #000;
+            color: #fff;
+            font-family: 'Montserrat', sans-serif;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, .font-serif {
+            font-family: 'Cinzel', serif;
+        }
+
+        .hero-section {
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.7)), url('https://sgetecymsgwpjhhqxkxu.supabase.co/storage/v1/object/public/contagysai/public/files/9f5ed94c-9381-4a13-8275-d1ebe242ec19/ain-hero.jpg');
             background-size: cover;
             background-position: center;
-            background-attachment: fixed;
-            background-repeat: no-repeat;
             height: 100vh;
             display: flex;
-            justify-content: center;
-            align-items: center;
-            font-family: 'Arial', sans-serif;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding-bottom: 5rem;
         }
 
-        .container {
-            text-align: center;
-            backdrop-filter: blur(5px);
-            padding: 60px 40px;
-            border-radius: 10px;
-            background: rgba(0, 0, 0, 0.4);
-            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.6);
+        .ticket-bar {
+            background: #000;
+            border-bottom: 1px solid #1e3a8a;
+            position: sticky;
+            top: 0;
+            z-index: 100;
         }
 
-        h1 {
-            font-size: 72px;
-            color: #ffffff;
-            text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.8);
-            letter-spacing: 3px;
+        .btn-gold {
+            background-color: #c5a059;
+            color: #000;
             font-weight: bold;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .btn-gold:hover {
+            background-color: #e2c08d;
+            transform: scale(1.05);
+        }
+
+        .news-card {
+            background: #111;
+            border: 1px solid #222;
+            transition: transform 0.3s ease;
+        }
+
+        .news-card:hover {
+            transform: translateY(-5px);
+            border-color: #3b82f6;
+        }
+
+        .blue-glow {
+            text-shadow: 0 0 15px rgba(59, 130, 246, 0.5);
+        }
+
+        .section-divider {
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #3b82f6, transparent);
+            margin: 4rem 0;
+        }
+
+        .nav-link {
+            position: relative;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -4px;
+            left: 0;
+            background-color: #3b82f6;
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
         }
     </style>
 </head>
 <body>
-    <div class="container">
-        <h1>The Man</h1>
+
+    <!-- Ticket Bar -->
+    <div class="ticket-bar py-3 px-6 flex justify-between items-center">
+        <div class="flex items-center space-x-4">
+            <button class="text-white hover:text-blue-400"><i class="fas fa-bars text-xl"></i></button>
+            <span class="uppercase tracking-widest text-sm font-semibold hidden md:block">Tickets Now On Sale</span>
+        </div>
+        <div class="absolute left-1/2 -translate-x-1/2 hidden lg:block">
+            <h2 class="text-xl font-serif blue-glow tracking-tighter">Alice In Neverland</h2>
+        </div>
+        <button class="btn-gold px-6 py-2 rounded text-sm">Get Tickets</button>
     </div>
+
+    <!-- Hero Section -->
+    <header class="hero-section px-8 text-center md:text-left">
+        <div class="max-w-4xl">
+            <h1 class="text-5xl md:text-8xl font-bold uppercase tracking-tight text-blue-400 mb-2">
+                Alice In Neverland
+            </h1>
+            <p class="text-2xl md:text-4xl font-serif text-yellow-600/80 mb-8 uppercase tracking-[0.2em]">A New Musical</p>
+            <div class="flex flex-col md:flex-row gap-4">
+                <div class="bg-black/50 backdrop-blur-md p-6 border border-blue-900/50 inline-block">
+                    <p class="text-xl uppercase tracking-widest mb-1">Broadway Previews Begin</p>
+                    <p class="text-3xl font-bold text-blue-400">OCTOBER 14</p>
+                    <p class="font-serif mt-2"><i class="fas fa-map-marker-alt mr-2"></i>New Amsterdam Theatre</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="max-w-5xl mx-auto px-6 py-24 text-center">
+        <h2 class="text-4xl md:text-6xl mb-12 uppercase tracking-widest text-blue-400">Curiosity Leads to Chaos</h2>
+        <div class="text-lg md:text-xl leading-relaxed text-gray-300 space-y-6">
+            <p>
+                When Alice chases a white rabbit through a portal in London, she doesn't find a tea party—she finds the Second Star to the Right. 
+                In a world where Wonderland and Neverland collide, the lines between childhood dreams and waking nightmares blur.
+            </p>
+            <p>
+                Featuring a hauntingly beautiful score and breathtaking aerial choreography, <strong>Alice In Neverland</strong> is the epic new musical reimagining of two timeless classics. Follow Alice as she teams up with the Lost Boys to face a darker, more dangerous Hook and a Queen of Hearts who wants more than just heads—she wants the magic of eternal youth.
+            </p>
+            <p class="pt-8 italic text-blue-200">
+                Directed by Tony Award® winner Michael Arden. Music and Lyrics by The Rescues.
+            </p>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- News Section -->
+    <section class="max-w-7xl mx-auto px-6 py-12">
+        <h2 class="text-3xl font-serif uppercase mb-12 text-center tracking-widest">Latest News</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- News Card 1 -->
+            <div class="news-card">
+                <img src="https://images.unsplash.com/photo-1514525253361-bee8718a340b?q=80&w=1000&auto=format&fit=crop" alt="Recording Studio" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <p class="text-blue-400 text-xs font-bold uppercase mb-2">Deadline</p>
+                    <h3 class="text-xl mb-4 uppercase">Casting Announced for Broadway Debut</h3>
+                    <a href="#" class="text-sm border-b border-blue-400 pb-1 hover:text-blue-400 transition-colors">Read More</a>
+                </div>
+            </div>
+            <!-- News Card 2 -->
+            <div class="news-card">
+                <img src="https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?q=80&w=1000&auto=format&fit=crop" alt="The Cast" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <p class="text-blue-400 text-xs font-bold uppercase mb-2">Variety</p>
+                    <h3 class="text-xl mb-4 uppercase">The Music of Neverland: Inside the Score</h3>
+                    <a href="#" class="text-sm border-b border-blue-400 pb-1 hover:text-blue-400 transition-colors">Read More</a>
+                </div>
+            </div>
+            <!-- News Card 3 -->
+            <div class="news-card">
+                <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?q=80&w=1000&auto=format&fit=crop" alt="Stage" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <p class="text-blue-400 text-xs font-bold uppercase mb-2">Broadway Direct</p>
+                    <h3 class="text-xl mb-4 uppercase">First Look: The Hook and The Rabbit</h3>
+                    <a href="#" class="text-sm border-b border-blue-400 pb-1 hover:text-blue-400 transition-colors">Read More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Signup Section -->
+    <section class="bg-blue-900/10 py-24 px-6 text-center mt-20">
+        <h2 class="text-4xl font-serif mb-4 uppercase tracking-tighter italic">We're Inviting You In...</h2>
+        <p class="mb-8 text-gray-400">Join the mailing list for exclusive pre-sale access and updates.</p>
+        <form class="max-w-md mx-auto flex flex-col md:flex-row gap-0">
+            <input type="email" placeholder="Email Address" class="flex-grow bg-transparent border-2 border-blue-900 px-6 py-3 focus:outline-none focus:border-blue-400 text-white">
+            <button class="bg-blue-900 hover:bg-blue-800 text-white font-bold px-8 py-3 transition-colors uppercase">Sign Up</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 px-6 text-center border-t border-zinc-900">
+        <div class="flex justify-center space-x-8 mb-8 text-2xl">
+            <a href="#" class="hover:text-blue-400"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="hover:text-blue-400"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="hover:text-blue-400"><i class="fab fa-tiktok"></i></a>
+            <a href="#" class="hover:text-blue-400"><i class="fab fa-youtube"></i></a>
+        </div>
+        <p class="font-serif text-lg mb-2">New Amsterdam Theatre</p>
+        <p class="text-gray-500 text-sm">214 W 42nd St, New York, NY 10036</p>
+        <div class="mt-8 text-[10px] text-gray-600 uppercase tracking-widest">
+            &copy; 2025 Alice In Neverland Musical. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script>
+        // Simple scroll effect for the header
+        window.addEventListener('scroll', () => {
+            const ticketBar = document.querySelector('.ticket-bar');
+            if (window.scrollY > 50) {
+                ticketBar.style.backgroundColor = 'rgba(0,0,0,0.95)';
+                ticketBar.style.backdropBlur = '10px';
+            } else {
+                ticketBar.style.backgroundColor = '#000';
+            }
+        });
+    </script>
 </body>
 </html>
